@@ -1,0 +1,660 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+h1 {
+    font-family: "Roboto Slab", serif;
+}
+
+.container {
+    padding: 0 10vw;
+}
+
+header {
+    width: 100%;
+    height: 8vw;
+    display: flex;
+    align-items: center;
+}
+
+header img {
+    width: 10%;
+}
+
+.first_sec {
+    display: flex;
+    justify-content: space-between;
+    padding: 5vw 0;
+}
+
+.first_text_area .icons i {
+    margin: 1vw 0;
+    font-size: 1.5vw;
+    margin-right: 0.5vw;
+}
+
+.first_text_area .icons span {
+    font-size: 1.3vw;
+    margin-right: 3vw;
+}
+
+.first_text_area h1 {
+    font-size: 5vw;
+    line-height: 100%;
+    margin: 2vw 0;
+}
+
+.first_text_area p {
+    font-size: 1.3vw;
+    line-height: 2vw;
+}
+
+.first_sec img {
+    width: 20vw;
+    margin: 4vw 8vw 0 0;
+}
+
+.second_sec {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10vw;
+}
+
+.second_sec img {
+    width: 40%;
+}
+
+.third_sec {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.o_course {
+    width: 60%;
+}
+
+.o_course h1 {
+    font-size: 4vw;
+}
+
+.o_course p {
+    font-size: 1.7vw;
+    line-height: 2.5vw;
+    margin: 4vw 0 0;
+}
+
+.third_sec img {
+    height: 23vw;
+}
+
+.fourth_sec {
+    display: flex;
+    align-items: center;
+    margin: 5vw 0;
+}
+
+.fourth_sec img {
+    width: 16vw;
+    margin-right: 8vw;
+}
+
+.fourth_sec .notes {
+    display: flex;
+    gap: 8vw;
+}
+
+.fourth_sec h2 {
+    font-weight: 700;
+    font-size: 1.9vw;
+    margin-bottom: 1vw;
+}
+
+.fourth_sec p {
+    font-size: 1.4vw;
+}
+
+.fifth_sec {
+    margin: 10vw 0;
+}
+
+.fifth_sec h1 {
+    font-size: 4vw;
+    margin-bottom: 7vw;
+}
+
+.fifth_sec .small-boxes {
+    display: flex;
+    justify-content: space-between;
+}
+
+.fifth_sec .small-boxes div {
+    width: 19vw;
+}
+
+.fifth_sec h2 {
+    font-size: 1.8vw;
+    color: #1E4681;
+    margin: 0.9vw 0;
+}
+
+.fifth_sec p {
+    font-size: 1.2vw;
+    line-height: 1.5vw;
+}
+
+.sixth_sec {
+    margin: 15vw 0 15vw 0;
+}
+
+.sixth_sec h1 {
+    font-size: 4vw;
+    margin-bottom: 3vw;
+}
+
+.sixth_sec li {
+    font-size: 1.7vw;
+    line-height: 2.6vw;
+}
+
+.seventh_sec{
+    padding: 0 5vw;
+
+}
+
+.seventh_sec h1 {
+    font-size: 4vw;
+    padding: 0 2vw;
+
+}
+
+.seventh_sec .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5vw;
+    margin: 9vw 0;
+}
+
+.seventh_sec .cards div {
+    width: calc((100% - 5vw) / 3);
+    border-radius: 2vw;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.seventh_sec .cards div img {
+    width: 100%;
+    height: 11vw;
+}
+
+.seventh_sec .cards div h2 {
+    font-size: 2vw;
+    margin: 1vw 1vw;
+}
+
+.seventh_sec .cards div p {
+    font-size: 1.7vw;
+    margin: 1.5vw 1vw;
+}
+
+.eightth_sec{
+    background-color: #EFEFEF;
+    padding-bottom: 5vw;
+}
+
+.eightth_sec .h1{
+    font-size: 4vw;
+    padding: 4vw 0  ;
+}
+
+.eightth_sec .box{
+    width: 58vw;
+    border-radius: 3vw;
+    background-color: white;
+    padding: 3vw;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.eightth_sec .box-in-box{
+    display: flex;
+    align-items: center;
+}
+.eightth_sec .box-in-box img:first-child{
+    width: 14vw;
+}
+.eightth_sec .box-in-box img:last-child{
+    width: 3vw;
+}
+
+.eightth_sec p{
+    font-size: 1.7vw;
+    line-height: 2.7vw;
+    padding-bottom: 2vw;
+}
+
+.eightth_sec .fb{
+    padding-left: 3vw;
+}
+
+.eightth_sec .fb h1{
+    font-size: 2.2vw;
+    margin-bottom: 2vw;
+}
+
+.nineth_sec{
+    padding: 12vw 0;
+    background-color: #9DC9C8;
+}
+
+.nineth_sec h1{
+    font-size: 4vw;
+}
+
+.nineth_sec .stoimost{
+    margin-top: 5vw;
+    font-size: 2vw;
+}
+
+.nineth_sec .rubl{
+    font-size: 6vw;
+    margin-bottom: 5vw;
+}
+
+.nineth_sec .nineth{
+    display: flex;
+}
+
+.nineth div{
+    width: 20vw;
+    margin-right: 5vw;
+}
+
+.nineth h2{
+    font-size: 2vw;
+}
+.nineth p{
+    padding-top: 1vw;
+    font-size: 1.2vw;
+}
+
+footer{
+    color: white;
+    background-color: black;
+padding: 3vw 0;
+}
+footer img{
+    color: white;
+}
+
+footer a{
+text-decoration: none;   
+color: white; 
+}
+
+.fot{
+    display: flex;
+    justify-content: space-between;
+}
+footer img{
+    width: 8vw;
+}
+.fot .icons{
+    font-size: 2vw;
+    margin: 1vw 1vw 0 0;
+}
+
+.fot .icons i{
+    margin-right: 1vw;
+    font-size: 2vw;
+
+}
+
+.fot a{
+    font-size: 1.8vw;
+}
+footer p{
+    margin: 10vw 0;
+    font-size: 1.2vw;
+
+}
+
+@media(min-width:601px) and (max-width:992px) {
+    .container {
+        margin-top: 3vw;
+    }
+
+    header img {
+        width: 12%;
+    }
+
+    .first_text_area .icons i {
+        font-size: 1.8vw;
+    }
+
+    .first_text_area .icons span {
+        font-size: 1.5vw;
+    }
+
+    .first_text_area h1 {
+        font-size: 6vw;
+        margin: 2vw 0;
+    }
+
+    .first_text_area p {
+        font-size: 1.7vw;
+        line-height: 3vw;
+    }
+
+    .first_sec img {
+        width: 22vw;
+        margin: 4vw 3vw 0 0;
+    }
+
+    .fourth_sec h2 {
+        font-size: 2.2vw;
+    }
+
+    .fourth_sec p {
+        font-size: 1.6vw;
+    }
+
+    .fifth_sec h1 {
+        font-size: 5vw;
+        margin-bottom: 7vw;
+    }
+
+    .fifth_sec .small-boxes div {
+        width: 19vw;
+    }
+
+    .fifth_sec h2 {
+        font-size: 2.2vw;
+        margin: 0.9vw 0;
+    }
+
+    .fifth_sec p {
+        font-size: 1.5vw;
+        line-height: 2vw;
+    }
+
+    .sixth_sec h1 {
+        font-size: 5vw;
+    }
+
+    .sixth_sec li {
+        font-size: 2vw;
+        line-height: 3vw;
+    }
+
+    .nineth div{
+    width: 30vw;
+    margin-right: 5vw;
+}
+
+    .nineth h2{
+    font-size: 3vw;
+}
+.nineth p{
+    padding-top: 1vw;
+    font-size: 2vw;
+}
+
+}
+
+@media(max-width:600px) {
+    .container {
+        margin-top: 5vw;
+    }
+
+    .first_sec {
+        display: block;
+        padding: 10vw 0;
+        position: relative;
+    }
+
+    header img {
+        width: 20%;
+    }
+
+    .first_text_area .icons i {
+        font-size: 3vw;
+    }
+
+    .first_text_area .icons span {
+        font-size: 2.5vw;
+    }
+
+    .first_text_area h1 {
+        font-size: 10vw;
+        margin: 4vw 0;
+    }
+
+    .first_text_area p {
+        font-size: 3vw;
+        line-height: 4vw;
+    }
+
+    .first_sec img {
+        width: 35vw;
+        margin: 4vw 5vw 0 0;
+        position: absolute;
+        right: 0vw;
+        bottom: -30vw;
+    }
+
+    .second_sec {
+        margin: 40vw 0 20vw;
+    }
+
+    .second_sec img {
+        width: 60%;
+    }
+
+    .third_sec {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .o_course {
+        width: 100%;
+    }
+
+    .o_course h1 {
+        font-size: 7vw;
+    }
+
+    .o_course p {
+        font-size: 3vw;
+        line-height: 5vw;
+    }
+
+    .third_sec img {
+        height: 40vw;
+    }
+
+
+    .fourth_sec {
+        margin: 7vw 0;
+    }
+
+    .fourth_sec img {
+        display: none;
+    }
+
+    .fourth_sec .notes {
+        width: 80%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10vw;
+    }
+
+    .fourth_sec h2 {
+        font-weight: 500;
+        font-size: 3.5vw;
+        margin-bottom: 1.5vw;
+    }
+
+    .fourth_sec p {
+        font-size: 2.5vw;
+        line-height: 3.3vw;
+    }
+
+    .fifth_sec {
+        margin: 15vw 0;
+    }
+
+    .fifth_sec h1 {
+        font-size: 7vw;
+    }
+
+    .fifth_sec .small-boxes {
+        display: block;
+    }
+
+    .fifth_sec .small-boxes div {
+        width: 44vw;
+        padding-bottom: 5vw;
+    }
+
+    .fifth_sec h2 {
+        font-size: 3vw;
+        margin: 0.9vw 0;
+    }
+
+    .fifth_sec p {
+        font-size: 2.6vw;
+        line-height: 3.3vw;
+    }
+
+
+    .sixth_sec h1 {
+        font-size: 7vw;
+    }
+
+    .sixth_sec li {
+        font-size: 3vw;
+        line-height: 5vw;
+    }
+
+    .seventh_sec h1 {
+        font-size: 6vw;
+    }
+
+    .seventh_sec .cards {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 5.5vw;
+        margin: 13vw 0;
+    }
+
+    .seventh_sec .cards div {
+        width: 50vw;
+        border-radius: 4vw;
+        box-shadow: rgba(100, 100, 111, 0.4) 0px 7px 20px 0px;
+    }
+
+    .seventh_sec .cards div img {
+        width: 100%;
+        height: 19vw;
+    }
+
+    .seventh_sec .cards div h2 {
+        font-size: 3.8vw;
+        margin: 1vw 2vw;
+    }
+
+    .seventh_sec .cards div p {
+        font-size: 3.3vw;
+        margin: 3.5vw 2vw;
+    }
+
+    .eightth_sec p{
+    font-size: 2.5vw;
+    line-height: 3.3vw;
+}
+
+.eightth_sec .fb h1{
+    font-size: 3vw;
+}
+
+.eightth_sec .h1{
+    font-size: 5vw;
+    padding: 4vw 0  ;
+}
+
+.eightth_sec .box{
+    width: 100%;
+}
+
+.nineth_sec{
+    padding: 15vw 0;
+}
+
+.nineth_sec .nineth{
+    display: flex;
+    justify-content: space-between;
+}
+
+.nineth_sec h1{
+    font-size: 6vw;
+}
+
+.nineth_sec .stoimost{
+    font-size: 3vw;
+}
+
+.nineth_sec .rubl{
+    font-size: 7vw;
+}
+
+
+.nineth div{
+    width: 35vw;
+}
+
+.nineth h2{
+    font-size: 3vw;
+}
+.nineth p{
+    padding-top: 1vw;
+    font-size: 2.5vw;
+}
+
+.fot{
+    display: block;
+}
+.fot .end{
+    margin-top: 10vw;
+
+}
+.fot p{
+   margin: 0;
+}
+footer img{
+    width: 11vw;
+}
+
+.fot .icons{
+    font-size: 3vw;
+}
+
+.fot .icons i{
+    font-size: 3vw;
+
+}
+.fot .end a{
+    font-size: 2.6vw;
+}
+footer p{
+    font-size: 2.2vw;
+
+}
+
+}
